@@ -1,22 +1,12 @@
 import { defineConfig, devices } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+
+import dotenv from 'dotenv';
 
 //npm install dotenv
 //ENV=dev npx playwright test
 const ENV = process.env.ENV || "qa";
 console.log('Running tests on Environment: ', ENV);
-try {
-  const contents = readFileSync(`config/.env.${ENV}`, 'utf8');
-  for (const line of contents.split(/\r?\n/)) {
-    const match = line.match(/^\s*(?:export\s+)?([\w.-]+)\s*=\s*(.*)?\s*$/);
-    if (match && process.env[match[1]] === undefined) {
-      const value = (match[2] ?? '').trim().replace(/^(?:"([^"]*)"|'([^']*)')$/, '$1$2');
-      process.env[match[1]] = value.split(/\s+#/)[0];
-    }
-  }
-} catch {
-  // Environment variables may be provided directly by the runner.
-}
+dotenv.config({ path: `config/.env.${ENV}` });
 
 export default defineConfig({
   testDir: './tests',
