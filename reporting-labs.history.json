@@ -1,0 +1,62 @@
+[
+ {
+  "time": 1796926274644,
+  "duration": 791.079,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796926347495,
+  "duration": 442.4409999999999,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796926521773,
+  "duration": 626.3130000000001,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796926633830,
+  "duration": 23672.983,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    15389
+   ]
+  }
+ },
+ {
+  "time": 1796926822961,
+  "duration": 19945.116,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    13450
+   ]
+  }
+ }
+]

@@ -6,7 +6,7 @@ import dotenv from 'dotenv';
 //ENV=dev npx playwright test
 const ENV = process.env.ENV || "qa";
 console.log('Running tests on Environment: ', ENV);
-dotenv.config({ path: `config/.env.${ENV}` });
+dotenv.config({ path: `.env.${ENV}` });
 
 export default defineConfig({
   testDir: './tests',
@@ -18,6 +18,11 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0,
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 2 : undefined,
+  timeout: 50 * 1000,
+  expect: {
+    timeout: 5000
+  },
+  /* Reporter to use. See https://playwright.dev/docs/test-reporters */
 
   reporter: process.env.CI
     ? [
@@ -36,10 +41,12 @@ export default defineConfig({
 
   use: {
     baseURL: process.env.BASE_URL,
-    screenshot: 'on',
-    video: 'on',
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
     trace: 'on-first-retry',
+   // retries: 3,
     headless: !process.env.CI ? false : true,
+    //fullyParallel: true,   ///* Run tests in files in parallel */
   },
 
   /* Configure projects for major browsers */

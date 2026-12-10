@@ -1,7 +1,7 @@
 import { Locator, Page, expect } from "@playwright/test";
 import { BasePage } from "../BasePage.js";
 
-class LoginPage extends BasePage {
+export class LoginPage extends BasePage {
 
     //Encapsulation is used to hide the locators and page object from other classes. The locators are private and can only be accessed within the class.
     // The page object is also private and can only be accessed within the class. This is done to prevent other classes from accessing the locators and page object directly.
@@ -27,18 +27,28 @@ class LoginPage extends BasePage {
 
     //functions
 
-    async goTo(baseUrl) {
+    async goToLoginPage(baseUrl: string): Promise<void> {
+        await this.page.goto(baseUrl);
+    }
+
+    async goTo(baseUrl: string) {
         await this.page.goto(baseUrl);
         await expect(this.page).toHaveTitle("Login");
         await this.page.waitForTimeout(5000);
     }
 
-    async validLogin(username, password) {
+    async getPageTitle(): Promise<string> {
+        return await this.page.title();
+    }
+
+    async validLogin(username: string, password: string) {
         await this.username.fill(username);
         await this.password.fill(password);
         await this.signInButton.click();
 
     }
 
+    async forgotPassword(): Promise<boolean> {
+        return this.forgotPasswordLink.isVisible();
+    }
 }
-module.exports = { LoginPage };

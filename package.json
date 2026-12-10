@@ -1,16 +1,22 @@
 {
   "name": "housing_project_accessibility",
   "version": "1.0.0",
-  "description": "",
+  "description": "Housing Project Accessibility",
   "main": "index.js",
   "scripts": {},
   "keywords": [],
-  "author": "",
+  "author": "Surbhi Tiwari",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
-    "dotenv": "^18.0.10"
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "axe-core": "^4.14.1",
+    "dotenv": "^18.0.10",
+    "reporting-labs": "^0.6.26",
+    "typescript": "^7.0.2"
   }
 }
