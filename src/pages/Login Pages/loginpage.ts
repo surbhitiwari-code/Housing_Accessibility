@@ -41,14 +41,16 @@ export class LoginPage extends BasePage {
         return await this.page.title();
     }
 
-    async validLogin(username: string, password: string) {
+    async validLogin(username: string, password: string) 
+    {
         await this.username.fill(username);
         await this.password.fill(password);
         await this.signInButton.click();
 
     }
 
-    async forgotPassword(): Promise<boolean> {
+    async forgotPassword(): Promise<boolean> 
+    {
         return this.forgotPasswordLink.isVisible();
     }
 }
