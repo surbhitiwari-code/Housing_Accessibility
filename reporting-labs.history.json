@@ -58,5 +58,100 @@
     13450
    ]
   }
+ },
+ {
+  "time": 1797228380519,
+  "duration": 974.2439999999999,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1797228810278,
+  "duration": 732.9610000000002,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1797229049331,
+  "duration": 439.259,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1797229031660,
+  "duration": 60039.097,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    18601
+   ]
+  }
+ },
+ {
+  "time": 1797229960059,
+  "duration": 24877.506999999998,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    15753
+   ]
+  }
+ },
+ {
+  "time": 1797230596166,
+  "duration": 283582.75399999996,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    18184
+   ]
+  }
+ },
+ {
+  "time": 1797230902207,
+  "duration": 65477.655999999995,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Login/loginpage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    19244
+   ]
+  }
  }
 ]
