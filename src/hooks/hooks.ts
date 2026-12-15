@@ -1,5 +1,6 @@
 import { test, expect } from '../../src/fixtures/pagefixtures.js';
 import type AxeBuilder from '@axe-core/playwright';
+//const env = require('../../utils/env');
 
 import * as env from '../utils/env.js';
 
@@ -24,6 +25,7 @@ test.beforeEach(async ({ loginPage, page }, testInfo) => {
 
     await page.goto(env.baseUrl);
     await loginPageInstance.validLogin(env.username, env.password);
+    await expect(page.getByText('NEC Housing', { exact: true })).toBeVisible();
 });
 
 test.afterAll(async () => {

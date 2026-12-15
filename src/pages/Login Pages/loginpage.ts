@@ -18,9 +18,9 @@ export class LoginPage extends BasePage {
         super(page);
 
         // Locators
-        this.username = page.getByRole('textbox', { name: 'Username' })
-        this.password = page.getByRole('textbox', { name: 'Password' })
-        this.signInButton = page.getByText('Login', { exact: true })
+        this.username = page.getByPlaceholder('Username', { exact: true })
+        this.password = page.getByPlaceholder('Password', { exact: true })
+        this.signInButton = page.getByRole('button', { name: 'Login', exact: true })
         this.pageTitles = page.locator("title");
         this.forgotPasswordLink = page.getByRole('link', { name: 'Reset Your Password' })
     }
