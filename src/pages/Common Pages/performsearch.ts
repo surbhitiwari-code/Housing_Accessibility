@@ -66,7 +66,12 @@ export class PerformSearch {
         // );
 
         // Click Search button
-        const searchButton = this.page.getByRole('button', {
+        const searchRegionId = await this.toggleSearchBtn.getAttribute('aria-controls');
+        if (!searchRegionId) {
+            throw new Error('Search panel does not expose its controlled region.');
+        }
+
+        const searchButton = this.page.locator(`#${searchRegionId}`).getByRole('button', {
             name: 'Search',
             exact: true
         });

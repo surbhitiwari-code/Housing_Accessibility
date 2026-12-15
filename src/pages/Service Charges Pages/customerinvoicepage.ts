@@ -18,4 +18,5 @@ export class CustomerInvoicePage extends BasePage {
         return await this.page.title();
     }
 
+    
 }

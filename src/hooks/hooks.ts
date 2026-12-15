@@ -25,7 +25,7 @@ test.beforeEach(async ({ loginPage, page }, testInfo) => {
 
     await page.goto(env.baseUrl);
     await loginPageInstance.validLogin(env.username, env.password);
-    await expect(page.getByText('NEC Housing', { exact: true })).toBeVisible();
+    await expect(page.locator('#t_TreeNav')).toBeVisible({ timeout: 15000 });
 });
 
 test.afterAll(async () => {

@@ -289,5 +289,153 @@
     21261
    ]
   }
+ },
+ {
+  "time": 1797315852918,
+  "duration": 384.90200000000004,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1797315874422,
+  "duration": 34436.691,
+  "passed": 0,
+  "failed": 3,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/CustomerInvoicePage.spec.ts::Simple Search Scan on Customer Invoice Page": [
+    "f",
+    24751
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    18817
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Customer Invoice Summary Page Scan": [
+    "f",
+    24021
+   ]
+  }
+ },
+ {
+  "time": 1797316345684,
+  "duration": 329.65599999999995,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1797316389687,
+  "duration": 319.462,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1797316480868,
+  "duration": 269.1500000000001,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1797316549625,
+  "duration": 62109.482,
+  "passed": 0,
+  "failed": 3,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/CustomerInvoicePage.spec.ts::Simple Search Scan on Customer Invoice Page": [
+    "f",
+    55606
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    15839
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Customer Invoice Summary Page Scan": [
+    "f",
+    24315
+   ]
+  }
+ },
+ {
+  "time": 1797329762879,
+  "duration": 58941.116,
+  "passed": 0,
+  "failed": 5,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/CustomerInvoicePage.spec.ts::Simple Search Scan on Customer Invoice Page": [
+    "f",
+    42506
+   ],
+   "chromium::tests/EstatesPartiesPage.spec.ts::Estates Parties Page Scan": [
+    "f",
+    41023
+   ],
+   "chromium::tests/EstatesPartiesPage.spec.ts::Simple Search Scan on Parties Page": [
+    "f",
+    40046
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    32029
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Customer Invoice Summary Page Scan": [
+    "f",
+    39658
+   ]
+  }
+ },
+ {
+  "time": 1797330613852,
+  "duration": 99698.116,
+  "passed": 0,
+  "failed": 5,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/CustomerInvoicePage.spec.ts::Simple Search Scan on Customer Invoice Page": [
+    "f",
+    76693
+   ],
+   "chromium::tests/EstatesPartiesPage.spec.ts::Estates Parties Page Scan": [
+    "f",
+    62553
+   ],
+   "chromium::tests/EstatesPartiesPage.spec.ts::Simple Search Scan on Parties Page": [
+    "f",
+    67681
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Login Page Scan": [
+    "f",
+    59510
+   ],
+   "chromium::tests/LoginPage.spec.ts::Accessibility Testing › Customer Invoice Summary Page Scan": [
+    "f",
+    62092
+   ]
+  }
  }
 ]

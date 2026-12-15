@@ -60,7 +60,10 @@ private async selectionOutsideFrame(searchLOV: Locator, strItemToSelect: string)
         await this.page.keyboard.type(strItemToSelect);
     }
 
-    await this.page.getByText(strItemToSelect, { exact: true }).click();
+    await this.page
+        .getByText(strItemToSelect, { exact: true })
+        .filter({ visible: true })
+        .click();
 }
 }
     
