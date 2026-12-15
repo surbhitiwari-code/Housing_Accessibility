@@ -2,11 +2,13 @@
 import { test as base } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { LoginPage } from '../pages/Login Pages/loginpage.js';
+import { CustomerInvoicePage } from "../pages/Service Charges Pages/customerinvoicepage.js";
 
 
 //define types for a page fixture
 type pageFixtures = { 
     loginPage: LoginPage;
+    customerInvoicePage: CustomerInvoicePage;
     accessibilityBuilder: AxeBuilder;
 };
 
@@ -16,6 +18,11 @@ export const test = base.extend<pageFixtures>({
     loginPage: async ({ page }, use) => {
         const loginPage = new LoginPage(page);
         await use(loginPage);
+    },
+
+    customerInvoicePage: async ({ page }, use) => {
+        const customerInvoicePage = new CustomerInvoicePage(page);
+        await use(customerInvoicePage);
     },
 
     accessibilityBuilder: async ({ page }, use) => {
