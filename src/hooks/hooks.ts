@@ -1,4 +1,4 @@
-import { test, expect } from '../../src/fixtures/pagefixtures.js';
+import { test, expect } from '../fixtures/pageFixtures.js';
 import type AxeBuilder from '@axe-core/playwright';
 //const env = require('../../utils/env');
 

@@ -1,5 +1,5 @@
 import { Locator, Page, expect } from "@playwright/test";
-import { BasePage } from "../BasePage.js";
+import { BasePage } from "../basePage.js";
 
 export class CustomerInvoicePage extends BasePage {
 

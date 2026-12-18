@@ -151,4 +151,25 @@ public async clickSubMenuItem(menuText: string): Promise<void> {
 
     await this.clickSubMenuItem('Parties');
 }
+
+public async selectMyPortal(): Promise<void> {
+
+        console.log('Entering MenusPage.selectMyPortal');
+
+        await this.clickNewTopLevelMenu('Myportal');
+    }
+
+public async selectMyDashboard(): Promise<void> {
+
+    console.log('Entering MenusPage.selectMyDashboard');
+
+    await this.clickSubMenuItem('MyDashboard');
+}
+
+    public async select360view(): Promise<void> {
+
+    console.log('Entering MenusPage.select360view');
+
+    await this.clickSubMenuItem('360view');
+}
 }

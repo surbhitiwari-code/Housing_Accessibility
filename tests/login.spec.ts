@@ -1,7 +1,7 @@
-import { test, expect } from '../src/fixtures/pagefixtures.js';
-//import { LoginPage } from '../src/pages/Login Pages/loginpage.js';
+import { log } from 'console';
+import { test, expect } from '../src/fixtures/pageFixtures.js';
 import "../src/hooks/hooks.js";
-import { CustomerInvoicePage } from '../src/pages/Service Charges Pages/customerinvoicepage.js';
+import { CustomerInvoicePage } from '../src/pages/ServiceChargesPages/customerInvoicePage.js';
 const baseUrl = process.env.BASE_URL;
 
 if (!baseUrl) {
@@ -9,16 +9,20 @@ if (!baseUrl) {
 }
 
   test('Login Page Scan', async ({ loginPage}) => {
-   // await loginPage.goToLoginPage(env.baseUrl);
+    log('Entering test: Login Page Scan');
+     
     await loginPage.goTo(baseUrl);
+
     expect(await loginPage.getPageTitle()).toBe("Login");
-    console.log('Login page Accessibility Test check');
     expect(await loginPage.forgotPassword()).toBeTruthy();
+    console.log('Login page Accessibility Test check');
     
 
   });
 
   test('Customer Invoice Summary Page Scan', async ({ customerInvoicePage }) => {
+    log('Entering test: Customer Invoice Summary Page Scan');
+
     expect(await customerInvoicePage.getPageTitle()).toBe("Customer Invoices");
 
   });
